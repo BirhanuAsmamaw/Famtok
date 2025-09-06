@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Test",
+    "phoneNumber": "2",
+    "sipAddress": "test.nathnael@sip.kolmisoft.com"
+  },
+  {
+    "name": "Test2",
+    "phoneNumber": "1",
+    "sipAddress": "test2.nathnael@sip.kolmisoft.com"
+  }
+]

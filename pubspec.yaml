@@ -1,0 +1,94 @@
+name: famtok
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.4.0
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  country_code_picker: ^3.1.0
+  pin_code_fields: ^8.0.1
+  iconsax: ^0.0.8
+  carousel_slider: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+  url_launcher: ^6.3.1
+  flutter_native_splash: ^2.4.4
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+  country_icons: ^3.0.0
+  flag: ^7.0.0
+  flutter_contacts: ^1.1.9+2
+  permission_handler: ^11.3.1
+  animated_splash_screen: ^1.3.0
+  page_transition: ^2.2.1
+  xml: ^6.5.0
+  http: ^1.3.0
+  flutter_secure_storage: ^9.2.4
+  provider: ^6.1.2
+  crypto: ^3.0.6
+  flutter_dotenv: ^5.2.1
+  flutter_stripe: ^11.4.0
+  phone_number: ^2.1.0
+  shared_preferences: ^2.0.17
+  path: any
+  siprix_voip_sdk: ^1.0.13
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Poppins # The name you'll use in your code
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf # Path to the Regular font file
+          weight: 400 # Optional: Font weight (normal is 400)
+        - asset: assets/fonts/Poppins-Bold.ttf # Path to the Bold font file
+          weight: 700 # Optional: Font weight (bold is 700)
+        - asset: assets/fonts/Poppins-Italic.ttf # Path to the Italic font file
+          style: italic # Optional: Font style
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/logo.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/logo.png
+  android_12:
+    image: assets/logo.png
+    color: "#ffffff"
+
+assets:
+  - assets/flags/
